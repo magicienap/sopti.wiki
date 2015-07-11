@@ -30,7 +30,7 @@ cd data
 cd ..
   ```
 
-6. Populate the SQL database:
+6. Populate/update the SQL database:
 
   ```bash
 cd db
@@ -45,5 +45,7 @@ cd ..
 # Then create `teachers.csv`
 ./make_teachers_csv.sh
   ```
+
+  You should also update the database (step 6) after that.
 
 8. (Optional) Install cron jobs to run the steps 5-7 periodically.
